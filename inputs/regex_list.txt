@@ -1,0 +1,6 @@
+# una expresión por línea
+(a|b)*abb
+a?b
+[ab]a+b
+a(b|c)d
+[a-z]1[0-3]?

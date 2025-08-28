@@ -1,0 +1,13 @@
+[project]
+name = "proyecto-1-tcc"
+version = "0.1.0"
+description = "Automata from regex: Shunting Yard (infix→postfix), NFA (Thompson), DFA (subset), minimization, and simulation."
+requires-python = ">=3.13"
+readme = "README.md"
+authors = [{ name = "Proyecto 1 Team" }]
+
+# No third-party deps yet; everything is stdlib. Add here when needed.
+dependencies = []
+
+[tool.vscode]
+# Doc-only: VS Code settings live in .vscode/settings.json

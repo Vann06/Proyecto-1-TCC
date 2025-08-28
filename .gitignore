@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.vscode/
+*.pyc
+*.pyo
+*.pyd
+*.coverage
+dist/
+build/
+*.egg-info/

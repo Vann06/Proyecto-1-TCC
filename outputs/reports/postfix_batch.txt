@@ -1,0 +1,5 @@
+1	(a|b)*abb	a b | * a . b . b .
+2	a?b	a ? b .
+3	[ab]a+b	a b | a + . b .
+4	a(b|c)d	a b c | . d .
+5	[a-z]1[0-3]?	a b | c | d | e | f | g | h | i | j | k | l | m | n | o | p | q | r | s | t | u | v | w | x | y | z | 1 . 0 1 | 2 | 3 | ? .

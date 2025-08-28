@@ -1,0 +1,16 @@
+digraph DFA {
+  rankdir=LR;
+  node [shape=circle];
+  start [shape=point];
+  start -> q6;
+  q3 [shape=doublecircle];
+  q0 -> q4 [label="a"];
+  q1 -> q2 [label="b"];
+  q1 -> q3 [label="a"];
+  q2 -> q2 [label="b"];
+  q2 -> q3 [label="a"];
+  q3 -> q3 [label="a"];
+  q4 -> q5 [label="a"];
+  q5 -> q1 [label="b"];
+  q6 -> q0 [label="a"];
+}
